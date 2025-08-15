@@ -1,36 +1,5 @@
 import { partners } from "../data/partnersdata";
 
-// export const ClientPartners = () => {
-//   return (
-//     <section className="w-full px-6 lg:px-20 py-16 bg-[#fdfdfd]">
-//       <div className="text-center mb-12">
-//         <h2 className="text-3xl font-bold text-[#202040] font-montserrat">
-//           Our Client Partners
-//         </h2>
-//         <p className="text-lg text-gray-600 mt-2 max-w-2xl mx-auto">
-//           Trusted by brands, media owners, and organizations to deliver results.
-//         </p>
-//       </div>
-
-//       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 items-center">
-//         {partners.map((partner, index) => (
-//           <div
-//             key={index}
-//             className="flex flex-col items-center justify-center bg-[#fdfdfd] p-6 rounded-lg shadow-sm hover:shadow-md transition"
-//           >
-//             <div className="grayscale hover:grayscale-0 transition duration-300">
-//               {partner.icon}
-//             </div>
-//             <span className="mt-3 font-medium text-gray-700">
-//               {partner.name}
-//             </span>
-//           </div>
-//         ))}
-//       </div>
-//     </section>
-//   );
-// };
-
 export const ClientPartners = () => {
   return (
     <section className="w-full px-6 lg:px-20 py-20 bg-gradient-to-b from-slate-50 via-white to-blue-50 relative overflow-hidden">
@@ -54,7 +23,6 @@ export const ClientPartners = () => {
             , media owners, and organizations to deliver exceptional results.
           </p>
         </div>
-
         <div className=" cursor-pointer grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 items-center">
           {partners.map((partner, index) => (
             <div
@@ -79,9 +47,8 @@ export const ClientPartners = () => {
             </div>
           ))}
         </div>
-
         <div className="mt-16 text-center">
-          <div className="cursor-pointer inline-flex items-center space-x-8 bg-white/60 backdrop-blur-sm border border-gray-200/50 rounded-2xl px-8 py-4 shadow-lg">
+          <div className="cursor-pointer inline-flex flex-col sm:flex-row sm:items-center sm:space-x-8 bg-white/60 backdrop-blur-sm border border-gray-200/50 rounded-2xl px-4 sm:px-8 py-6 sm:py-4 shadow-lg space-y-4 sm:space-y-0 max-w-md sm:max-w-none mx-auto">
             <div className="text-center">
               <div className="text-2xl font-bold text-gray-800 font-montserrat">
                 150+
@@ -90,7 +57,10 @@ export const ClientPartners = () => {
                 Active Partners
               </div>
             </div>
-            <div className="w-px h-8 bg-gray-300"></div>
+
+            <div className="hidden sm:block w-px h-8 bg-gray-300"></div>
+            <div className="sm:hidden w-full h-px bg-gray-300"></div>
+
             <div className="text-center">
               <div className="text-2xl font-bold text-gray-800 font-montserrat">
                 98%
@@ -99,7 +69,10 @@ export const ClientPartners = () => {
                 Success Rate
               </div>
             </div>
-            <div className="w-px h-8 bg-gray-300"></div>
+
+            <div className="hidden sm:block w-px h-8 bg-gray-300"></div>
+            <div className="sm:hidden w-full h-px bg-gray-300"></div>
+
             <div className="text-center">
               <div className="text-2xl font-bold text-gray-800 font-montserrat">
                 24/7
@@ -108,7 +81,6 @@ export const ClientPartners = () => {
             </div>
           </div>
         </div>
-
         <div className="text-center mt-12">
           <button className=" cursor-pointer font-poppins inline-flex items-center px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-xl hover:from-blue-700 hover:to-purple-700 transform hover:scale-105 transition-all duration-300 shadow-2xl">
             Become a Partner
