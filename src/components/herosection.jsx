@@ -4,7 +4,7 @@ import ModernGridBackground from "./ui/GridSmallBackgroundDemo";
 export const HeroSection = () => {
   return (
     <ModernGridBackground>
-      <section className=" mt-20  w-full px-6 lg:px-8">
+      <section className="mt-16 sm:mt-20 w-full px-6 lg:px-8">
         <div className="flex flex-col  items-center text-center gap-y-4 md:gap-y-6">
           <h1 className="text-4xl font-montserrat md:text-5xl font-bold text-[#202040] leading-[1.2] z-10 md:px-8">
             Empowering Brands Through Media Partnerships
